@@ -2873,7 +2873,7 @@
       "properties": {
         "Node name for S&R": "DirectorStoryboardGrid"
       },
-      "widgets_values": [512, 288, "1x4"],
+      "widgets_values": [1024, 576, "1x4"],
       "title": "World Builder · Storyboard: take, still, render",
       "color": "#3f789e",
       "bgcolor": "#1f2a33"
